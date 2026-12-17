@@ -1,0 +1,15 @@
+{
+  "name": "toejpris",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personlig PWA der følger priser på favorit-tøj på tværs af webshops",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js",
+    "check": "node --no-warnings=ExperimentalWarning scripts/check-url.js"
+  }
+}
